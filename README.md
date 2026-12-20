@@ -146,6 +146,7 @@
 | 18 | Groq Audio | [groq.com](https://groq.com) | Fast voice inference. Devs  [github](https://github.com/JPShag/AI-Tools). |
 | 19 | NIM Audio | [build.nvidia.com](https://build.nvidia.com) | Model audio demos. Tech  [github](https://github.com/JPShag/AI-Tools). |
 | 20 | LMArena Audio | [lmarena.ai](https://lmarena.ai) | Compare voice models. Evaluators  [github](https://github.com/JPShag/AI-Tools). |
+| - | ReMynd | [remyndai.com](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ## Code Assistants
 | S.No | Tool Name | Website URL | Description |
